@@ -1,0 +1,11 @@
+{
+  "sounds_enabled": true,
+  "theme": "classic",
+  "piece_colors": {
+    "RED": "#DC3545",
+    "GREEN": "#28A745",
+    "YELLOW": "#FFC107",
+    "BLUE": "#007BFF"
+  },
+  "piece_shape": "round"
+}

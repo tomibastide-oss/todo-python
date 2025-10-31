@@ -1,0 +1,91 @@
+{
+  "players": [
+    {
+      "color": "RED",
+      "is_ai": false,
+      "name": "celeee",
+      "avatar_path": "C:/Users/tomasbastide/Downloads/ludo(pruebas1)/avatares/mujeres/mujer_018.png",
+      "coins": 0,
+      "pieces": [
+        {
+          "piece_id": 0,
+          "position": -1,
+          "is_at_home": true,
+          "is_finished": false
+        },
+        {
+          "piece_id": 1,
+          "position": -1,
+          "is_at_home": true,
+          "is_finished": false
+        },
+        {
+          "piece_id": 2,
+          "position": -1,
+          "is_at_home": true,
+          "is_finished": false
+        },
+        {
+          "piece_id": 3,
+          "position": -1,
+          "is_at_home": true,
+          "is_finished": false
+        }
+      ]
+    },
+    {
+      "color": "YELLOW",
+      "is_ai": false,
+      "name": "tom",
+      "avatar_path": "C:/Users/tomasbastide/Downloads/ludo(pruebas1)/avatares/varones/varon_004.png",
+      "coins": 0,
+      "pieces": [
+        {
+          "piece_id": 0,
+          "position": 4,
+          "is_at_home": false,
+          "is_finished": false
+        },
+        {
+          "piece_id": 1,
+          "position": -1,
+          "is_at_home": true,
+          "is_finished": false
+        },
+        {
+          "piece_id": 2,
+          "position": -1,
+          "is_at_home": true,
+          "is_finished": false
+        },
+        {
+          "piece_id": 3,
+          "position": -1,
+          "is_at_home": true,
+          "is_finished": false
+        }
+      ]
+    }
+  ],
+  "current_player_idx": 0,
+  "dice_value": 0,
+  "game_started": true,
+  "players_config": [
+    {
+      "name": "celeee",
+      "color": "RED",
+      "is_ai": false,
+      "avatar": "C:/Users/tomasbastide/Downloads/ludo(pruebas1)/avatares/mujeres/mujer_018.png"
+    },
+    {
+      "name": "tom",
+      "color": "YELLOW",
+      "is_ai": false,
+      "avatar": "C:/Users/tomasbastide/Downloads/ludo(pruebas1)/avatares/varones/varon_004.png"
+    }
+  ],
+  "config": {
+    "sounds_enabled": true,
+    "theme": "halloween"
+  }
+}
